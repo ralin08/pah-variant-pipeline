@@ -1,0 +1,244 @@
+Type,Name,GeneSymbol,ClinicalSignificance,PhenotypeList,Assembly,ReviewStatus,VariationID,ProteinChange,wt_aa,position,mt_aa,EVE_prediction
+single nucleotide variant,NM_000277.3(PAH):c.169G>A (p.Glu57Lys),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,92737,p.Glu57Lys,E,57,K,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1010G>T (p.Gly337Val),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102467,p.Gly337Val,G,337,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1019T>C (p.Ile340Thr),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102469,p.Ile340Thr,I,340,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1022A>G (p.Lys341Arg),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102472,p.Lys341Arg,K,341,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1030G>C (p.Gly344Arg),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102480,p.Gly344Arg,G,344,R,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1031G>T (p.Gly344Val),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102482,p.Gly344Val,G,344,V,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1066T>C (p.Tyr356His),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102512,p.Tyr356His,Y,356,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1089G>T (p.Lys363Asn),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102517,p.Lys363Asn,K,363,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1100T>C (p.Leu367Pro),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,GRCh38,reviewed by expert panel,102525,p.Leu367Pro,L,367,P,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1112A>G (p.Lys371Arg),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102527,p.Lys371Arg,K,371,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1132A>T (p.Thr378Ser),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102535,p.Thr378Ser,T,378,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1237C>T (p.Arg413Cys),PAH,Uncertain significance,not provided|Phenylketonuria|PAH-related disorder,GRCh38,reviewed by expert panel,102576,p.Arg413Cys,R,413,C,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1264G>A (p.Glu422Lys),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102583,p.Glu422Lys,E,422,K,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1271T>C (p.Leu424Ser),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102584,p.Leu424Ser,L,424,S,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.158G>A (p.Arg53His),PAH,Uncertain significance,not provided|Phenylketonuria|not specified|PAH-related disorder|Mild hyperphenylalaninemia,GRCh38,reviewed by expert panel,102601,p.Arg53His,R,53,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.175G>T (p.Asp59Tyr),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102615,p.Asp59Tyr,D,59,Y,Benign
+single nucleotide variant,NM_000277.3(PAH):c.176A>G (p.Asp59Gly),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102616,p.Asp59Gly,D,59,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.187A>C (p.Thr63Pro),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102619,p.Thr63Pro,T,63,P,Benign
+single nucleotide variant,NM_000277.3(PAH):c.190C>A (p.His64Asn),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102620,p.His64Asn,H,64,N,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.368G>T (p.Arg123Ile),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102658,p.Arg123Ile,R,123,I,Benign
+single nucleotide variant,NM_000277.3(PAH):c.386A>T (p.Asp129Val),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102662,p.Asp129Val,D,129,V,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.460T>A (p.Tyr154Asn),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102684,p.Tyr154Asn,Y,154,N,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.46T>C (p.Ser16Pro),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102689,p.Ser16Pro,S,16,P,
+single nucleotide variant,NM_000277.3(PAH):c.473G>C (p.Arg158Pro),PAH,Uncertain significance,not provided|Phenylketonuria|PAH-related disorder,GRCh38,reviewed by expert panel,102694,p.Arg158Pro,R,158,P,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.479A>C (p.Gln160Pro),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102695,p.Gln160Pro,Q,160,P,Benign
+single nucleotide variant,NM_000277.3(PAH):c.493G>C (p.Ala165Pro),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102701,p.Ala165Pro,A,165,P,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.500A>G (p.Asn167Ser),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,GRCh38,reviewed by expert panel,102703,p.Asn167Ser,N,167,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.523C>G (p.Pro175Ala),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,GRCh38,reviewed by expert panel,102722,p.Pro175Ala,P,175,A,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.59A>T (p.Gln20Leu),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102749,p.Gln20Leu,Q,20,L,
+single nucleotide variant,NM_000277.3(PAH):c.60G>C (p.Gln20His),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102757,p.Gln20His,Q,20,H,
+single nucleotide variant,NM_000277.3(PAH):c.650G>A (p.Cys217Tyr),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102772,p.Cys217Tyr,C,217,Y,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.689T>G (p.Val230Gly),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102785,p.Val230Gly,V,230,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.737C>A (p.Ala246Asp),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102812,p.Ala246Asp,A,246,D,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.740G>A (p.Gly247Asp),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102817,p.Gly247Asp,G,247,D,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.743T>C (p.Leu248Pro),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102819,p.Leu248Pro,L,248,P,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.743T>G (p.Leu248Arg),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102820,p.Leu248Arg,L,248,R,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.789C>G (p.Phe263Leu),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102833,p.Phe263Leu,F,263,L,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.791A>T (p.His264Leu),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102834,p.His264Leu,H,264,L,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.793T>G (p.Cys265Gly),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102835,p.Cys265Gly,C,265,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.796A>G (p.Thr266Ala),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,"criteria provided, single submitter",102837,p.Thr266Ala,T,266,A,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.802T>C (p.Tyr268His),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102841,p.Tyr268His,Y,268,H,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.811C>T (p.His271Tyr),PAH,Uncertain significance,not provided|Phenylketonuria|See cases,GRCh38,reviewed by expert panel,102849,p.His271Tyr,H,271,Y,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.828G>T (p.Met276Ile),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102859,p.Met276Ile,M,276,I,Benign
+single nucleotide variant,NM_000277.3(PAH):c.853C>T (p.His285Tyr),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102879,p.His285Tyr,H,285,Y,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.864G>C (p.Leu288Phe),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102881,p.Leu288Phe,L,288,F,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.869A>G (p.His290Arg),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102883,p.His290Arg,H,290,R,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.981T>G (p.Phe327Leu),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,102922,p.Phe327Leu,F,327,L,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1004A>C (p.Lys335Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,120257,p.Lys335Thr,K,335,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1171A>G (p.Ser391Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,120261,p.Ser391Gly,S,391,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1240T>C (p.Tyr414His),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,120265,p.Tyr414His,Y,414,H,Pathogenic
+Indel,NM_000277.3(PAH):c.284_285delinsCA (p.Ile95Thr),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,GRCh38,reviewed by expert panel,120272,p.Ile95Thr,I,95,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.350C>T (p.Thr117Ile),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,120273,p.Thr117Ile,T,117,I,Benign
+single nucleotide variant,NM_000277.3(PAH):c.568G>A (p.Val190Met),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,GRCh38,reviewed by expert panel,120279,p.Val190Met,V,190,M,Benign
+single nucleotide variant,NM_000277.3(PAH):c.682G>A (p.Glu228Lys),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,GRCh38,reviewed by expert panel,120284,p.Glu228Lys,E,228,K,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.812A>T (p.His271Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,120287,p.His271Leu,H,271,L,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.869A>T (p.His290Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,120290,p.His290Leu,H,290,L,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.887A>G (p.Asp296Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,120291,p.Asp296Gly,D,296,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.781C>G (p.Arg261Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,133314,p.Arg261Gly,R,261,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1156T>C (p.Tyr386His),PAH,Uncertain significance,not provided|not specified|Phenylketonuria,GRCh38,"criteria provided, multiple submitters, no conflicts",193805,p.Tyr386His,Y,386,H,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1286A>C (p.Gln429Pro),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",193988,p.Gln429Pro,Q,429,P,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.895T>C (p.Phe299Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,208182,p.Phe299Leu,F,299,L,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.800A>T (p.Gln267Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,225135,p.Gln267Leu,Q,267,L,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1003A>G (p.Lys335Glu),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,280984,p.Lys335Glu,K,335,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.590T>G (p.Leu197Trp),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",281024,p.Leu197Trp,L,197,W,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.983C>T (p.Thr328Ile),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,GRCh38,reviewed by expert panel,281073,p.Thr328Ile,T,328,I,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1210G>C (p.Ala404Pro),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",285364,p.Ala404Pro,A,404,P,Benign
+single nucleotide variant,NM_000277.3(PAH):c.299A>G (p.His100Arg),PAH,Uncertain significance,Phenylketonuria|not specified|Inborn genetic diseases|not provided,GRCh38,reviewed by expert panel,306914,p.His100Arg,H,100,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.289A>C (p.Ile97Leu),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,GRCh38,reviewed by expert panel,376937,p.Ile97Leu,I,97,L,Benign
+single nucleotide variant,NM_000277.3(PAH):c.757G>A (p.Asp253Asn),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,422049,p.Asp253Asn,D,253,N,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.637C>T (p.Leu213Phe),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,430401,p.Leu213Phe,L,213,F,Benign
+single nucleotide variant,NM_000277.3(PAH):c.506G>C (p.Arg169Pro),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,446524,p.Arg169Pro,R,169,P,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.566C>G (p.Thr189Arg),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",451812,p.Thr189Arg,T,189,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.71A>G (p.Tyr24Cys),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, multiple submitters, no conflicts",458080,p.Tyr24Cys,Y,24,C,Benign
+single nucleotide variant,NM_000277.3(PAH):c.607T>A (p.Cys203Ser),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",499662,p.Cys203Ser,C,203,S,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1150C>T (p.Pro384Ser),PAH,Uncertain significance,Phenylketonuria|not specified,GRCh38,reviewed by expert panel,551270,p.Pro384Ser,P,384,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.587C>A (p.Ser196Tyr),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,556878,p.Ser196Tyr,S,196,Y,Benign
+single nucleotide variant,NM_000277.3(PAH):c.307G>T (p.Gly103Cys),PAH,Uncertain significance,Phenylketonuria|not specified|PAH-related disorder,GRCh38,reviewed by expert panel,553638,p.Gly103Cys,G,103,C,Benign
+single nucleotide variant,NM_000277.3(PAH):c.65C>A (p.Thr22Lys),PAH,Uncertain significance,Phenylketonuria|not specified,GRCh38,"criteria provided, multiple submitters, no conflicts",550122,p.Thr22Lys,T,22,K,
+single nucleotide variant,NM_000277.3(PAH):c.1089G>C (p.Lys363Asn),PAH,Uncertain significance,Phenylketonuria|not specified|not provided,GRCh38,"criteria provided, multiple submitters, no conflicts",554266,p.Lys363Asn,K,363,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.379G>A (p.Glu127Lys),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,549954,p.Glu127Lys,E,127,K,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.880T>A (p.Phe294Ile),PAH,Uncertain significance,Phenylketonuria|Inborn genetic diseases,GRCh38,"criteria provided, multiple submitters, no conflicts",578020,p.Phe294Ile,F,294,I,Pathogenic
+Indel,NM_000277.3(PAH):c.470_471delinsAC (p.Arg157Asn),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,GRCh38,reviewed by expert panel,590772,p.Arg157Asn,R,157,N,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1100T>G (p.Leu367Arg),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,619161,p.Leu367Arg,L,367,R,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1099C>G (p.Leu367Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,619153,p.Leu367Val,L,367,V,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.934G>C (p.Gly312Arg),PAH,Uncertain significance,Phenylketonuria|not specified,GRCh38,reviewed by expert panel,619151,p.Gly312Arg,G,312,R,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.817T>C (p.Ser273Pro),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,619148,p.Ser273Pro,S,273,P,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.470G>C (p.Arg157Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,619162,p.Arg157Thr,R,157,T,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.362T>C (p.Phe121Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,619155,p.Phe121Ser,F,121,S,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.184C>G (p.Leu62Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,619149,p.Leu62Val,L,62,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.176A>T (p.Asp59Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,619154,p.Asp59Val,D,59,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.886G>C (p.Asp296His),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,805822,p.Asp296His,D,296,H,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.134T>C (p.Val45Ala),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,805809,p.Val45Ala,V,45,A,Benign
+single nucleotide variant,NM_000277.3(PAH):c.59A>C (p.Gln20Pro),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,805805,p.Gln20Pro,Q,20,P,
+single nucleotide variant,NM_000277.3(PAH):c.47C>A (p.Ser16Tyr),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,805803,p.Ser16Tyr,S,16,Y,
+single nucleotide variant,NM_000277.3(PAH):c.146C>A (p.Ala49Asp),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",872776,p.Ala49Asp,A,49,D,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1066T>G (p.Tyr356Asp),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,872846,p.Tyr356Asp,Y,356,D,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.380A>G (p.Glu127Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,872833,p.Glu127Gly,E,127,G,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.233A>T (p.Glu78Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,872831,p.Glu78Val,E,78,V,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.232G>C (p.Glu78Gln),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,872830,p.Glu78Gln,E,78,Q,Benign
+single nucleotide variant,NM_000277.3(PAH):c.280A>G (p.Ile94Val),PAH,Uncertain significance,Phenylketonuria|not specified|PAH-related disorder,GRCh38,reviewed by expert panel,883981,p.Ile94Val,I,94,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.44T>A (p.Leu15His),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",880692,p.Leu15His,L,15,H,
+single nucleotide variant,NM_000277.3(PAH):c.23A>C (p.Asn8Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",880693,p.Asn8Thr,N,8,T,
+single nucleotide variant,NM_000277.3(PAH):c.302A>G (p.Asp101Gly),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",918108,p.Asp101Gly,D,101,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1312A>G (p.Asn438Asp),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,932270,p.Asn438Asp,N,438,D,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1235T>G (p.Val412Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,932266,p.Val412Gly,V,412,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1124A>G (p.Gln375Arg),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,932257,p.Gln375Arg,Q,375,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.968C>T (p.Thr323Ile),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,932258,p.Thr323Ile,T,323,I,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.896T>C (p.Phe299Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,932267,p.Phe299Ser,F,299,S,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.871G>T (p.Val291Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,932255,p.Val291Leu,V,291,L,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.656T>C (p.Phe219Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,932275,p.Phe219Ser,F,219,S,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.791A>G (p.His264Arg),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",952467,p.His264Arg,H,264,R,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.821A>G (p.Lys274Arg),PAH,Uncertain significance,Intellectual disability|Inborn genetic diseases,GRCh38,"criteria provided, single submitter",975467,p.Lys274Arg,K,274,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1166C>G (p.Ala389Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,987753,p.Ala389Gly,A,389,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.970A>G (p.Ile324Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,987909,p.Ile324Val,I,324,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.949T>C (p.Tyr317His),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,987911,p.Tyr317His,Y,317,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1237C>G (p.Arg413Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,987912,p.Arg413Gly,R,413,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1334G>T (p.Cys445Phe),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,991615,p.Cys445Phe,C,445,F,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1120A>G (p.Ile374Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",991616,p.Ile374Val,I,374,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.538A>G (p.Met180Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,991621,p.Met180Val,M,180,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.105A>G (p.Ile35Met),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",991625,p.Ile35Met,I,35,M,Benign
+single nucleotide variant,NM_000277.3(PAH):c.947A>T (p.Glu316Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1044612,p.Glu316Val,E,316,V,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.200C>G (p.Ser67Cys),PAH,Uncertain significance,Phenylketonuria|not provided,GRCh38,"criteria provided, multiple submitters, no conflicts",1056831,p.Ser67Cys,S,67,C,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.499A>T (p.Asn167Tyr),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1065373,p.Asn167Tyr,N,167,Y,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1103A>G (p.Glu368Gly),PAH,Uncertain significance,Phenylketonuria|not provided,GRCh38,reviewed by expert panel,1185012,p.Glu368Gly,E,368,G,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.983C>A (p.Thr328Asn),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1327556,p.Thr328Asn,T,328,N,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1204T>A (p.Phe402Ile),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1327562,p.Phe402Ile,F,402,I,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1166C>A (p.Ala389Glu),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1327566,p.Ala389Glu,A,389,E,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.295A>G (p.Arg99Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1463860,p.Arg99Gly,R,99,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.703C>A (p.Gln235Lys),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1384686,p.Gln235Lys,Q,235,K,Benign
+single nucleotide variant,NM_000277.3(PAH):c.661G>A (p.Glu221Lys),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1439279,p.Glu221Lys,E,221,K,Benign
+single nucleotide variant,NM_000277.3(PAH):c.392T>C (p.Phe131Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1428257,p.Phe131Ser,F,131,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.945T>A (p.Asp315Glu),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1474010,p.Asp315Glu,D,315,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1093C>T (p.Leu365Phe),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1421014,p.Leu365Phe,L,365,F,Benign
+single nucleotide variant,NM_000277.3(PAH):c.146C>T (p.Ala49Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1476195,p.Ala49Val,A,49,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.212G>C (p.Arg71Pro),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1480944,p.Arg71Pro,R,71,P,Benign
+single nucleotide variant,NM_000277.3(PAH):c.63A>C (p.Glu21Asp),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1402572,p.Glu21Asp,E,21,D,
+single nucleotide variant,NM_000277.3(PAH):c.182A>G (p.Asn61Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1514901,p.Asn61Ser,N,61,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.234A>T (p.Glu78Asp),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1443943,p.Glu78Asp,E,78,D,Benign
+single nucleotide variant,NM_000277.3(PAH):c.950A>G (p.Tyr317Cys),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1436015,p.Tyr317Cys,Y,317,C,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.74T>C (p.Ile25Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1489178,p.Ile25Thr,I,25,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1136T>C (p.Val379Ala),PAH,Uncertain significance,Phenylketonuria|not provided,GRCh38,reviewed by expert panel,1693226,p.Val379Ala,V,379,A,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1194A>C (p.Lys398Asn),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1693228,p.Lys398Asn,K,398,N,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.599C>A (p.Thr200Asn),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1693229,p.Thr200Asn,T,200,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.667A>T (p.Asn223Tyr),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1693233,p.Asn223Tyr,N,223,Y,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.793T>C (p.Cys265Arg),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1693238,p.Cys265Arg,C,265,R,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1127A>G (p.Asn376Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1714193,p.Asn376Ser,N,376,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.148A>G (p.Lys50Glu),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1719791,p.Lys50Glu,K,50,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.656T>A (p.Phe219Tyr),PAH,Uncertain significance,Inborn genetic diseases|Phenylketonuria,GRCh38,"criteria provided, multiple submitters, no conflicts",1754238,p.Phe219Tyr,F,219,Y,Benign
+single nucleotide variant,NM_000277.3(PAH):c.952A>G (p.Ile318Val),PAH,Uncertain significance,Inborn genetic diseases|Phenylketonuria,GRCh38,"criteria provided, multiple submitters, no conflicts",1767270,p.Ile318Val,I,318,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1096C>G (p.Pro366Ala),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,1810389,p.Pro366Ala,P,366,A,Benign
+single nucleotide variant,NM_000277.3(PAH):c.211C>T (p.Arg71Cys),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,2137414,p.Arg71Cys,R,71,C,Benign
+single nucleotide variant,NM_000277.3(PAH):c.419C>T (p.Ala140Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2173312,p.Ala140Val,A,140,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.22A>G (p.Asn8Asp),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2167364,p.Asn8Asp,N,8,D,
+single nucleotide variant,NM_000277.3(PAH):c.752C>T (p.Ser251Phe),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2200553,p.Ser251Phe,S,251,F,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.626T>C (p.Ile209Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2191302,p.Ile209Thr,I,209,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1210G>T (p.Ala404Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2428043,p.Ala404Ser,A,404,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.458T>C (p.Val153Ala),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1909281,p.Val153Ala,V,153,A,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1342C>T (p.Leu448Phe),PAH,Uncertain significance,Phenylketonuria|Inborn genetic diseases,GRCh38,"criteria provided, multiple submitters, no conflicts",1912436,p.Leu448Phe,L,448,F,Benign
+single nucleotide variant,NM_000277.3(PAH):c.214T>G (p.Leu72Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1933740,p.Leu72Val,L,72,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.371C>A (p.Thr124Asn),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",1943030,p.Thr124Asn,T,124,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1282C>G (p.Gln428Glu),PAH,Uncertain significance,Phenylketonuria|Inborn genetic diseases,GRCh38,"criteria provided, multiple submitters, no conflicts",1952308,p.Gln428Glu,Q,428,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.257G>A (p.Arg86His),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, multiple submitters, no conflicts",1990037,p.Arg86His,R,86,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.44T>G (p.Leu15Arg),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2017036,p.Leu15Arg,L,15,R,
+single nucleotide variant,NM_000277.3(PAH):c.98G>T (p.Gly33Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2074268,p.Gly33Val,G,33,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.574A>G (p.Lys192Glu),PAH,Uncertain significance,Phenylketonuria|not provided,GRCh38,"criteria provided, multiple submitters, no conflicts",2094072,p.Lys192Glu,K,192,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.826A>T (p.Met276Leu),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",2226702,p.Met276Leu,M,276,L,Benign
+single nucleotide variant,NM_000277.3(PAH):c.668A>G (p.Asn223Ser),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",2388853,p.Asn223Ser,N,223,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1315A>G (p.Ser439Gly),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",2445852,p.Ser439Gly,S,439,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.586T>A (p.Ser196Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,2573211,p.Ser196Thr,S,196,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.229T>C (p.Tyr77His),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,2573214,p.Tyr77His,Y,77,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.467C>A (p.Ala156Glu),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",2577258,p.Ala156Glu,A,156,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.385G>C (p.Asp129His),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",2581517,p.Asp129His,D,129,H,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.679C>A (p.Leu227Met),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",2581597,p.Leu227Met,L,227,M,Benign
+single nucleotide variant,NM_000277.3(PAH):c.961C>A (p.Leu321Ile),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",2637450,p.Leu321Ile,L,321,I,Benign
+single nucleotide variant,NM_000277.3(PAH):c.419C>A (p.Ala140Glu),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",2643247,p.Ala140Glu,A,140,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1273G>A (p.Asp425Asn),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",2682032,p.Asp425Asn,D,425,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.374T>C (p.Ile125Thr),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",2682033,p.Ile125Thr,I,125,T,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.776C>G (p.Ala259Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2691864,p.Ala259Gly,A,259,G,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.206C>T (p.Pro69Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2705509,p.Pro69Leu,P,69,L,Benign
+single nucleotide variant,NM_000277.3(PAH):c.553A>G (p.Lys185Glu),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",2765012,p.Lys185Glu,K,185,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1347G>T (p.Gln449His),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",3208023,p.Gln449His,Q,449,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.964G>T (p.Ala322Ser),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3251448,p.Ala322Ser,A,322,S,Benign
+Indel,NM_000277.3(PAH):c.500_504delinsGCTAT (p.Asn167Ser),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3251706,p.Asn167Ser,N,167,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.157C>G (p.Arg53Gly),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3251787,p.Arg53Gly,R,53,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1192A>G (p.Lys398Glu),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3251788,p.Lys398Glu,K,398,E,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.922C>A (p.Leu308Ile),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3251856,p.Leu308Ile,L,308,I,Benign
+single nucleotide variant,NM_000277.3(PAH):c.695A>T (p.Gln232Leu),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3251908,p.Gln232Leu,Q,232,L,Benign
+single nucleotide variant,NM_000277.3(PAH):c.965C>T (p.Ala322Val),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3336568,p.Ala322Val,A,322,V,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.790C>T (p.His264Tyr),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3339145,p.His264Tyr,H,264,Y,Benign
+single nucleotide variant,NM_000277.3(PAH):c.126A>C (p.Lys42Asn),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3366818,p.Lys42Asn,K,42,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1108G>C (p.Glu370Gln),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3384934,p.Glu370Gln,E,370,Q,Benign
+single nucleotide variant,NM_000277.3(PAH):c.696G>C (p.Gln232His),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3385145,p.Gln232His,Q,232,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1303G>A (p.Asp435Asn),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3385149,p.Asp435Asn,D,435,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.317T>C (p.Val106Ala),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,3393463,p.Val106Ala,V,106,A,Benign
+single nucleotide variant,NM_000277.3(PAH):c.55G>C (p.Gly19Arg),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",3413311,p.Gly19Arg,G,19,R,
+single nucleotide variant,NM_000277.3(PAH):c.1315A>T (p.Ser439Cys),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",3413313,p.Ser439Cys,S,439,C,Benign
+single nucleotide variant,NM_000277.3(PAH):c.386A>C (p.Asp129Ala),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",3647449,p.Asp129Ala,D,129,A,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1276A>C (p.Asn426His),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",3648333,p.Asn426His,N,426,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.152T>C (p.Val51Ala),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",3706389,p.Val51Ala,V,51,A,Benign
+single nucleotide variant,NM_000277.3(PAH):c.511G>T (p.Gly171Trp),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,reviewed by expert panel,3771197,p.Gly171Trp,G,171,W,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.413A>G (p.Tyr138Cys),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",3885129,p.Tyr138Cys,Y,138,C,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1120A>C (p.Ile374Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",3891893,p.Ile374Leu,I,374,L,Benign
+single nucleotide variant,NM_000277.3(PAH):c.419C>G (p.Ala140Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",3891894,p.Ala140Gly,A,140,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1073T>C (p.Leu358Ser),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3896548,p.Leu358Ser,L,358,S,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.934G>A (p.Gly312Ser),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3902505,p.Gly312Ser,G,312,S,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.137G>A (p.Gly46Asp),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3902766,p.Gly46Asp,G,46,D,Benign
+single nucleotide variant,NM_000277.3(PAH):c.139G>T (p.Ala47Ser),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3907193,p.Ala47Ser,A,47,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1108G>A (p.Glu370Lys),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",3907415,p.Glu370Lys,E,370,K,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1333T>C (p.Cys445Arg),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059219,p.Cys445Arg,C,445,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.331C>G (p.Arg111Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059221,p.Arg111Gly,R,111,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.855T>G (p.His285Gln),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059223,p.His285Gln,H,285,Q,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1325G>T (p.Gly442Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059227,p.Gly442Val,G,442,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.337A>G (p.Lys113Glu),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059228,p.Lys113Glu,K,113,E,Benign
+single nucleotide variant,NM_000277.3(PAH):c.949T>A (p.Tyr317Asn),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059230,p.Tyr317Asn,Y,317,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.308G>T (p.Gly103Val),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059231,p.Gly103Val,G,103,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.11C>A (p.Ala4Glu),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059232,p.Ala4Glu,A,4,E,
+single nucleotide variant,NM_000277.3(PAH):c.1346A>G (p.Gln449Arg),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059233,p.Gln449Arg,Q,449,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1300G>A (p.Ala434Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059234,p.Ala434Thr,A,434,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1054G>A (p.Gly352Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,no assertion criteria provided,4059236,p.Gly352Ser,G,352,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.957A>C (p.Glu319Asp),PAH,Uncertain significance,not provided|Inborn genetic diseases,GRCh38,"criteria provided, multiple submitters, no conflicts",4084204,p.Glu319Asp,E,319,D,Benign
+single nucleotide variant,NM_000277.3(PAH):c.517C>T (p.Pro173Ser),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",4130184,p.Pro173Ser,P,173,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.446T>C (p.Phe149Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",4531377,p.Phe149Ser,F,149,S,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.427G>A (p.Asp143Asn),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",4532923,p.Asp143Asn,D,143,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1037G>T (p.Gly346Val),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",4535496,p.Gly346Val,G,346,V,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.188C>A (p.Thr63Asn),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",4536132,p.Thr63Asn,T,63,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.912G>C (p.Gln304His),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",4537283,p.Gln304His,Q,304,H,Benign
+single nucleotide variant,NM_000277.3(PAH):c.228G>C (p.Glu76Asp),PAH,Uncertain significance,Phenylketonuria,GRCh38,reviewed by expert panel,4540588,p.Glu76Asp,E,76,D,Benign
+single nucleotide variant,NM_000277.3(PAH):c.575A>C (p.Lys192Thr),PAH,Uncertain significance,Inborn genetic diseases,GRCh38,"criteria provided, single submitter",4626855,p.Lys192Thr,K,192,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1223G>C (p.Arg408Pro),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",4688281,p.Arg408Pro,R,408,P,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.743T>A (p.Leu248Gln),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",4688566,p.Leu248Gln,L,248,Q,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.266C>G (p.Pro89Arg),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",4689197,p.Pro89Arg,P,89,R,Benign
+single nucleotide variant,NM_000277.3(PAH):c.394G>A (p.Ala132Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",4698131,p.Ala132Thr,A,132,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.884C>T (p.Ser295Leu),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",4737621,p.Ser295Leu,S,295,L,Benign
+single nucleotide variant,NM_000277.3(PAH):c.593A>G (p.Tyr198Cys),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",4744950,p.Tyr198Cys,Y,198,C,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.230A>G (p.Tyr77Cys),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",4751439,p.Tyr77Cys,Y,77,C,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1198A>G (p.Arg400Gly),PAH,Uncertain significance,not specified,GRCh38,"criteria provided, single submitter",4847677,p.Arg400Gly,R,400,G,Uncertain
+single nucleotide variant,NM_000277.3(PAH):c.1309A>G (p.Ile437Val),PAH,Uncertain significance,not provided,GRCh38,"criteria provided, single submitter",4918197,p.Ile437Val,I,437,V,Benign
+single nucleotide variant,NM_000277.3(PAH):c.260G>A (p.Ser87Asn),PAH,Uncertain significance,not provided|Phenylketonuria,GRCh38,"criteria provided, multiple submitters, no conflicts",4918201,p.Ser87Asn,S,87,N,Benign
+single nucleotide variant,NM_000277.3(PAH):c.1013A>G (p.Asp338Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",5003326,p.Asp338Gly,D,338,G,Benign
+single nucleotide variant,NM_000277.3(PAH):c.454C>A (p.Pro152Thr),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",5003556,p.Pro152Thr,P,152,T,Benign
+single nucleotide variant,NM_000277.3(PAH):c.310G>T (p.Ala104Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",5003736,p.Ala104Ser,A,104,S,Benign
+single nucleotide variant,NM_000277.3(PAH):c.974A>C (p.Tyr325Ser),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",5003807,p.Tyr325Ser,Y,325,S,Pathogenic
+single nucleotide variant,NM_000277.3(PAH):c.1336A>G (p.Ser446Gly),PAH,Uncertain significance,Phenylketonuria,GRCh38,"criteria provided, single submitter",5005024,p.Ser446Gly,S,446,G,Benign
