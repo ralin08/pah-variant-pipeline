@@ -5,14 +5,14 @@ Target deck: `1y5flsrwiLYfy5xbRFecHXl_zz-Bb038BRyPJFqPcr7w`
 **Unchanged:** Title, TOC, Research Question & Hypothesis, Background, Complication,
 Purpose of the Enzyme, Why this gene, **RESULTS 1 – The Control Problem** (counts left as submitted).
 
-> ⚠️ **One inconsistency to decide about.** RESULTS 1 states 793 missense / 565 pathogenic /
-> 5 benign / 243 VUS, from the original filter. The blind-control slides below report 490
-> pathogenic and 7 benign, from the corrected filter (ClinVar's own missense annotation;
-> nonsense and start-loss excluded). If you want them to agree without touching the counts,
-> add one footnote to RESULTS 1:
-> *"Counts from the initial filter. A later pass using ClinVar's molecular-consequence
-> annotation excludes nonsense and start-loss changes, giving 765 / 490 / 7 / 238; the
-> blind-control analysis uses that corrected set."*
+## ADD TO: "RESULTS 1 – The Control Problem"
+
+Leave all four counts (793 / 565 / 5 / 243) exactly as they are. Add this one line as a
+footnote at the bottom of the slide, in small type:
+
+> *Counts from the initial filter. A later pass using ClinVar's own molecular-consequence
+> annotation excludes nonsense (e.g. p.Trp326Ter) and start-loss changes, giving
+> 765 / 490 / 7 / 238; the blind-control analysis uses that corrected set.*
 
 ---
 
