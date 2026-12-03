@@ -1,0 +1,8 @@
+# LOVD full downloads are redistributable only with curator permission.
+# Download your own copy into data/ (see docs/DATA_SOURCES.md).
+data/*.txt
+data/*.tsv
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
